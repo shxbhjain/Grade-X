@@ -197,4 +197,4 @@ Useful for development, demos, and CI testing.
 ## License
 
 MIT License
-Use it, modify it, but don’t pretend it’s production-ready unless you actually harden it.
+Use it, but don’t pretend it’s production-ready unless you actually harden it.
