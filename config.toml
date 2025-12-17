@@ -1,0 +1,11 @@
+
+model = "gpt-4o-mini"
+
+[email]
+use_imap = true
+imap_host = "imap.gmail.com"
+email_address = "shxbhjain@gmail.com"
+app_password = "drez fhjq vtip edon"
+fetch_count = 20
+[app]
+output_csv = "outputs/action_plan.csv"

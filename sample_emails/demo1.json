@@ -1,0 +1,17 @@
+[
+  {
+    "subject": "Assignment 3 deadline extended",
+    "from": "prof.jain@univ.edu",
+    "body": "Hello students, The deadline for Assignment 3 has been extended to December 7, 2025. Please submit via the portal."
+  },
+  {
+    "subject": "Group meeting: project discussion",
+    "from": "class.rep@univ.edu",
+    "body": "Let's meet on Friday at 4 PM in lab 3 to discuss the project. Bring your laptops."
+  },
+  {
+    "subject": "Invoice for vending machine purchase",
+    "from": "services@vendingcorp.com",
+    "body": "Your purchase receipt is attached. No action required."
+  }
+]
